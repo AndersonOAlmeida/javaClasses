@@ -15,6 +15,8 @@ public class RentalService {
     private BrazilTaxService bts;
 
     /* Constructors */
+    /* Essa classe não terá construtores vazios porque para ser gerado um serviço de aluguel, precisamos ser informados de forma
+     * obrigatória */
     public RentalService(Double pricePerHour, Double pricePerDay, BrazilTaxService bts) {
         this.pricePerHour = pricePerHour;
         this.pricePerDay = pricePerDay;

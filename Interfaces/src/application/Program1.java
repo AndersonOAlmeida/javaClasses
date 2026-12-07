@@ -46,7 +46,7 @@ public class Program1 {
         System.out.print("Entre com o preço por dia: ");
         double pricePerDay = sc.nextDouble();
 
-        /* Criando um serviço de alugue, passando os valores do aluguel e do imposto para o cálculo */
+        /* Criando um serviço de aluguel, passando os valores do aluguel e do imposto para o cálculo */
         RentalService rs = new RentalService(pricePerHour, pricePerDay, new BrazilTaxService());
 
         /* Processando uma fatura, passando todas as informações de pagamento */
