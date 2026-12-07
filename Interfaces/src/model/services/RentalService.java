@@ -38,10 +38,12 @@ public class RentalService {
             /* Fazendo o cálculo do pagamento sem imposto caso o período dê um período de dias */
             basicPayment = pricePerDay * Math.ceil(hours / 24);
         }
+        /* OBS: a função Math.ceil arredonda um valor para cima, ou seja, um valor 4.20 vira 5 */
 
         /* Adicionando o valor da taxa */
         double tax = bts.tax(basicPayment);
 
+        /* Calculando o valor da fatura com o tempo em horas e o valor da taxa */
         cr.setInvoice(new Invoice(basicPayment, tax));
     }
 }
