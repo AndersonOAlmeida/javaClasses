@@ -12,12 +12,12 @@ public class RentalService {
     private Double pricePerDay;
 
     /* Compositions */
-    private BrazilTaxService bts;
+    private TaxService bts;
 
     /* Constructors */
     /* Essa classe não terá construtores vazios porque para ser gerado um serviço de aluguel, precisamos ser informados de forma
      * obrigatória */
-    public RentalService(Double pricePerHour, Double pricePerDay, BrazilTaxService bts) {
+    public RentalService(Double pricePerHour, Double pricePerDay, TaxService bts) {
         this.pricePerHour = pricePerHour;
         this.pricePerDay = pricePerDay;
         this.bts = bts;
