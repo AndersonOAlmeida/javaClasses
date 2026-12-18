@@ -12,15 +12,15 @@ public class RentalService {
     private Double pricePerDay;
 
     /* Compositions */
-    private TaxService bts;
+    private TaxService ts;
 
     /* Constructors */
     /* Essa classe não terá construtores vazios porque para ser gerado um serviço de aluguel, precisamos ser informados de forma
      * obrigatória */
-    public RentalService(Double pricePerHour, Double pricePerDay, TaxService bts) {
+    public RentalService(Double pricePerHour, Double pricePerDay, TaxService ts) {
         this.pricePerHour = pricePerHour;
         this.pricePerDay = pricePerDay;
-        this.bts = bts;
+        this.ts = ts;
     }
 
     /* Methods */
@@ -41,7 +41,7 @@ public class RentalService {
         /* OBS: a função Math.ceil arredonda um valor para cima, ou seja, um valor 4.20 vira 5 */
 
         /* Adicionando o valor da taxa */
-        double tax = bts.tax(basicPayment);
+        double tax = ts.tax(basicPayment);
 
         /* Calculando o valor da fatura com o tempo em horas e o valor da taxa */
         cr.setInvoice(new Invoice(basicPayment, tax));
